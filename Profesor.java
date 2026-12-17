@@ -7,7 +7,7 @@ public class Profesor
     public Profesor(String nombreProfesor, String apellidos, int edad)
     {
         this.nombreProfesor = nombreProfesor;
-        this.apellidos = apellidos;
+        this.apellidos = apellido;
         this.edad = edad;
     }
 }
