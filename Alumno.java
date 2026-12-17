@@ -1,13 +1,13 @@
 public class Alumno
 {
-   private String nombre;
-   private String apellido;
+   private String nombre_alumo;
+   private String apellidos;
    private int edad;
 
    public Alumno(String nombre, String apellido, int edad)
    {
-       this.nombre = nombre;
-       this.apellido = apellido;
+       this.nombre_alumnno = nombre;
+       this.apellidos = apellido;
        this.edad = edad;
    }
 
